@@ -7,12 +7,12 @@ Senior Software Engineer with nearly **7 years** of experience, including extens
 • 🫆 Identity & Security: Microsoft Entra ID, WSO2, SAML, OAuth 2.0, Firebase Authentication  
 • 📱 Mobile & Cross-Platform: Android (Kotlin/Java), React Native  
 • 🔎 Testing: Cypress, Unit & Integration Testing  
-• 🤖 AI-Assisted Engineering: Agentic Coding (Claude Code), Prompt Engineering; developed a driving instructor management application with automated document generation and reporting (personal project).  
-• 🛠️ Projects: AI-based systems ([Python](https://github.com/DanutGavrus/Get-songs-on-Spotify-based-on-your-facial-emotions)) | Algorithms and Data Structures ([C](https://github.com/DanutGavrus/9-C-apps-about-Fundamental-Algorithms-and-Data-Structures)) | Linux and [POSIX](https://github.com/DanutGavrus/3-C-apps-about-POSIX) (C) | OOP ([Swing](https://github.com/DanutGavrus/5-Java-GUI-apps-using-Swing)) | 2D Games (C# in [Unity](https://github.com/DanutGavrus/7-2D-Mobile-Games-using-CSharp-in-Unity)) | Automation Tools ([Selenium](https://github.com/DanutGavrus/Web-Scraping-using-Selenium-in-Python)).
+• 🤖 AI-Assisted Engineering: Agentic Coding (Claude Code), Prompt Engineering; developed a driving instructor management application with automated document generation and reporting (personal project).
 
 **Portfolio**  
 • A small project: "_Real-Time Messaging [App](https://github.com/DanutGavrus/Real-Time-Web-Messaging-using-React-TS-Firebase-and-Tailwind-CSS)_". It is [running live here](https://live-chat-bde08.firebaseapp.com).  
 • Bachelor thesis: "_Emotion-based Spotify recommendation system ([AI/Python](https://github.com/DanutGavrus/Get-songs-on-Spotify-based-on-your-facial-emotions))_".  
+• 🛠️ Projects: Algorithms and Data Structures ([C](https://github.com/DanutGavrus/9-C-apps-about-Fundamental-Algorithms-and-Data-Structures)) | Linux and [POSIX](https://github.com/DanutGavrus/3-C-apps-about-POSIX) (C) | OOP ([Swing](https://github.com/DanutGavrus/5-Java-GUI-apps-using-Swing)) | 2D Games (C# in [Unity](https://github.com/DanutGavrus/7-2D-Mobile-Games-using-CSharp-in-Unity)) | Automation Tools ([Selenium](https://github.com/DanutGavrus/Web-Scraping-using-Selenium-in-Python)).  
 • My [repositories](https://github.com/DanutGavrus?tab=repositories) contain meaningful images.
 
 **About me**  
