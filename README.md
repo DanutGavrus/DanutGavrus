@@ -1,7 +1,7 @@
 Senior Software Engineer with nearly **7 years** of experience, including extensive FinTech expertise across payments, digital onboarding, and identity verification. Specialized in **Java and Spring Boot**, combining full-stack engineering with hands-on technical leadership. Experienced in software architecture, complex enterprise integrations, and delivering products from concept to production.
 
 • 🖥️ Backend: Java, Spring Boot, Kotlin, Spring Security, Hibernate (JPA), Jetty, Tomcat, Python  
-• 🛢️ Databases & Messaging: SQL, NoSQL, PostgreSQL, Firestore, Kafka, ZooKeeper  
+• 🛢️ Databases & Messaging: SQL, NoSQL, PostgreSQL, Flyway, Firestore, Kafka, ZooKeeper  
 • 💻 Frontend: Angular, React, TypeScript, JavaScript, Bootstrap, Tailwind CSS  
 • 🌐 DevOps: Docker, Kubernetes, Harbor, Linux, Linode, Apache HTTP Server, Jenkins, GitHub Actions, AWS S3  
 • 🫆 Identity & Security: OAuth 2.0, JWT, SAML, Microsoft Entra ID, WSO2, Firebase Authentication  
