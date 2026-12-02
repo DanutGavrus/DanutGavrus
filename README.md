@@ -1,19 +1,20 @@
-Senior Software Engineer with nearly **7 years** of experience, including extensive FinTech expertise across payments, digital onboarding, and identity verification. Specialized in **Java and Spring Boot**, combining full-stack engineering with hands-on technical leadership. Experienced in software architecture, complex enterprise integrations, and delivering products from concept to production.
+Senior Software Engineer with **7 years** of experience, including extensive FinTech expertise across payments, digital onboarding, and identity verification. Specialized in **Java and Spring Boot**, combining full-stack engineering with hands-on **technical leadership**. Experienced in software architecture, complex enterprise integrations, and delivering products from concept to production.
 
-• 🖥️ Backend: Java, Spring Boot, Kotlin, Spring Security, Hibernate (JPA), Jetty, Tomcat, Python  
-• 🛢️ Databases & Messaging: SQL, NoSQL, PostgreSQL, Flyway, Firestore, Kafka, ZooKeeper  
-• 💻 Frontend: Angular, React, TypeScript, JavaScript, Bootstrap, Tailwind CSS  
-• 🌐 DevOps: Docker, Kubernetes, Harbor, Linux, Linode, Apache HTTP Server, Jenkins, GitHub Actions, AWS S3  
-• 🫆 Identity & Security: OAuth 2.0, JWT, SAML, Microsoft Entra ID, WSO2, Firebase Authentication  
-• 📱 Mobile & Cross-Platform: Android (Kotlin/Java), React Native  
-• 🔎 Testing: Unit & Integration Testing (JUnit), Cypress  
-• 🤖 AI-Assisted Engineering: Agentic Coding (Claude Code), Prompt Engineering; developed a driving instructor management application with automated document generation and reporting (personal project).
+• 🖥️ Backend: Java, Kotlin, Spring Boot, Spring Security, Spring Data JPA, Hibernate, REST APIs, Maven, Tomcat  
+• 🛢️ Databases: SQL, PostgreSQL, Flyway, NoSQL, MongoDB, Google Cloud Firestore  
+• 🏗️ Architecture & Distributed Systems: System Design, Microservices, Apache Kafka  
+• 💻 Frontend: Angular, React, TypeScript, JavaScript  
+• 🌐 DevOps: CI/CD, Jenkins, GitHub Actions, Docker, Kubernetes, Linux, Apache HTTP Server, AWS S3, Git  
+• 🫆 Identity & Security: SSO, OAuth 2.0, JWT, SAML, Microsoft Entra ID, Firebase Authentication  
+• 🔎 Testing: Unit, Integration & End-to-End Testing, JUnit, Cypress  
+• 📱 Mobile & Cross-Platform: Android (Kotlin, Java), React Native  
+• 🤖 AI-Assisted Engineering: Agentic Coding, Claude Code  
 
 **Portfolio**  
-• A small project: "_Real-Time Messaging [App](https://github.com/DanutGavrus/Real-Time-Web-Messaging-using-React-TS-Firebase-and-Tailwind-CSS)_". It is [running live here](https://live-chat-bde08.firebaseapp.com).  
-• Bachelor thesis: "_Emotion-based Spotify recommendation system ([AI/Python](https://github.com/DanutGavrus/Get-songs-on-Spotify-based-on-your-facial-emotions))_".  
-• 🛠️ Projects: Algorithms and Data Structures ([C](https://github.com/DanutGavrus/9-C-apps-about-Fundamental-Algorithms-and-Data-Structures)) | Linux and [POSIX](https://github.com/DanutGavrus/3-C-apps-about-POSIX) (C) | OOP ([Swing](https://github.com/DanutGavrus/5-Java-GUI-apps-using-Swing)) | 2D Games (C# in [Unity](https://github.com/DanutGavrus/7-2D-Mobile-Games-using-CSharp-in-Unity)) | Automation Tools ([Selenium](https://github.com/DanutGavrus/Web-Scraping-using-Selenium-in-Python)).  
-• My [repositories](https://github.com/DanutGavrus?tab=repositories) contain meaningful images.
+• A cool project: "_Real-Time Messaging [App](https://github.com/DanutGavrus/Real-Time-Web-Messaging-using-React-TS-Firebase-and-Tailwind-CSS)_". It is running live [here](https://live-chat-bde08.firebaseapp.com).  
+• Bachelor thesis: "_Emotion-based Spotify recommendation system ([AI, Python](https://github.com/DanutGavrus/Get-songs-on-Spotify-based-on-your-facial-emotions))_".  
+• 🛠️ Old projects: Algorithms and Data Structures ([C](https://github.com/DanutGavrus/9-C-apps-about-Fundamental-Algorithms-and-Data-Structures)) | Linux and [POSIX](https://github.com/DanutGavrus/3-C-apps-about-POSIX) (C) | OOP ([Swing](https://github.com/DanutGavrus/5-Java-GUI-apps-using-Swing)) | 2D Games (C# in [Unity](https://github.com/DanutGavrus/7-2D-Mobile-Games-using-CSharp-in-Unity)) | Automation Tools ([Selenium](https://github.com/DanutGavrus/Web-Scraping-using-Selenium-in-Python)).  
+• My [repositories](https://github.com/DanutGavrus?tab=repositories) contain meaningful READMEs.
 
 **About me**  
 • Took part in a teens political party as I want to be part of the people who make the community better. I presented a Basketball Court project to my city's mayor and it was implemented in 2015. It is around 14m long and 7.5m wide, and it's still freely used in the central park of my natal city.  
